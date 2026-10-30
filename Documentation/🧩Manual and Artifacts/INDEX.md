@@ -8,4 +8,5 @@ How to use it and how it is built.
 | Page | What |
 |---|---|
 | [ARCHITECTURE.md](ARCHITECTURE.md) | SCANALYZER.Launcher architecture |
+| [SMOKE.md](SMOKE.md) | Smoke test — SCANALYZER.Launcher |
 <!-- /wiki:index -->
