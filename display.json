@@ -2,5 +2,5 @@
   "name": "Scanalyzer",
   "icon": "\ud83d\udd17",
   "description": "Alias launching Scanalyzer.Like.audio",
-  "app": "APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Launcher/index.html"
+  "route": "#/scanalyzer"
 }
