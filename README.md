@@ -1,10 +1,15 @@
-# SCANALYZER.Launcher
+# SCANALYZER.Launcher — retired
 
-A launcher alias for `APK.audio`. It adds a "Scanalyzer" entry to the APK:OS launcher and redirects to the Scanalyzer web front, `../SCANALYZER.Like.audio/Web_Front/dist/index.html`, which is built in the sibling SCANALYZER.Like.audio repository. It holds no code of its own.
+**Retired 2026-10-30 (architecture audit, the reversible option).** This repository is kept as a pointer; it holds no manifest and no page. The GitHub repository is kept, never deleted.
 
-- [Principles](Documentation/🏛Philosophy/PRINCIPLES.md) — what it keeps, and where it falls short of what it claims.
-- [Architecture](Documentation/🧩Manual and Artifacts/ARCHITECTURE.md) — how it is launched, its parts, and its data flow.
-- [Delivery](Documentation/🌍Publishing/DELIVERY.md) — which image carries it and where it lands.
+It was a launcher alias: a `display.json` tile named "Scanalyzer" (`route: "#/scanalyzer"`) and an `index.html` that meta-refreshed to `../SCANALYZER.Like.audio/Web_Front/dist/index.html` — a sibling repository's untracked build output, which 404'd wherever that build had not run. CONFIG.MENU was the same alias under a second name.
+
+## Where Scanalyzer is launched now
+
+- **The application tile:** `SCANALYZER.Like.audio/display.json` (id `SCAN`, `app: APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Like.audio/Web_Front/dist/index.html`) — the one launcher entry for the whole app.
+- **The window:** `PODS/POD.THIN/OS/Scanalyzer/display.json` and the nine per-screen `PODS/POD.THIN/OS/Scanalyzer */` displays.
+
+To bring the alias back, restore the two files from commit `0d89d5e` of this repository (`git checkout 0d89d5e -- display.json index.html`) — or, better, give the OS display a `"launcher": "APK:Softapps/SCANALYZER_SUITE/SCANALYZER.Launcher"` field, the convention CAPTURE.Extractor follows.
 
 Remote: https://github.com/LikeDotAudio/APK.softapp.SCANALYZER.Launcher
 
