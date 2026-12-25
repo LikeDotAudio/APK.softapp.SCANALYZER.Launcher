@@ -11,3 +11,7 @@ This repository keeps no runtime contract. It has no topic, route, port, setting
 ## The retired contract
 Commit `0d89d5e` holds a `display.json` with tile name "Scanalyzer" and route `#/scanalyzer`, and an `index.html`
 that redirected to `../SCANALYZER.Like.audio/Web_Front/dist/index.html`.
+
+## Audit coverage
+Read in full: `README.md` (the only first-party file).
+Not read: `Documentation/` other than this file.
